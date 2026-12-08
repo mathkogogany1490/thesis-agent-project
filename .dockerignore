@@ -1,0 +1,12 @@
+.git
+.idea
+**/.venv
+**/node_modules
+**/__pycache__
+**/*.pyc
+**/.env
+**/storage
+**/dist
+**/.DS_Store
+*.pptx
+jenkins/

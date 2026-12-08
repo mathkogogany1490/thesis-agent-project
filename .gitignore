@@ -1,0 +1,10 @@
+.env
+.jenkins-app-dir
+.venv
+__pycache__/
+*.pyc
+node_modules/
+dist/
+backend/storage/*
+!backend/storage/.gitkeep
+.DS_Store
