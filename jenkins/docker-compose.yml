@@ -2,6 +2,8 @@ services:
   jenkins:
     build: .
     container_name: research-jenkins
+    group_add:
+      - "0"
     ports:
       - "9090:8080"
       - "50000:50000"

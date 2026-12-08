@@ -1,3 +1,5 @@
+name: thesis_agent_project
+
 services:
   postgres:
     image: pgvector/pgvector:pg16
