@@ -8,3 +8,5 @@ dist/
 backend/storage/*
 !backend/storage/.gitkeep
 .DS_Store
+.idea/
+actions-runner/
